@@ -158,7 +158,8 @@ Build an AI-powered culinary assistant that helps users discover recipes, cookin
 
 **Watch it in action:**
 
-https://github.com/user-attachments/assets/personal-chef-demo.mp4
+<video src="https://github.com/dfizzy247/LangChain-Python-SimpleOne/raw/main/Personal_Chef_ChatUI.mp4" controls="controls" style="max-width: 730px;">
+</video>
 
 ---
 
@@ -196,7 +197,8 @@ Create a sophisticated multi-agent system where a main coordinator agent delegat
 
 **Watch the complete workflow:**
 
-https://github.com/user-attachments/assets/wedding-planner-demo.mp4
+<video src="https://github.com/dfizzy247/LangChain-Python-SimpleOne/raw/main/Wedding_planning_Test_Overview.mp4" controls="controls" style="max-width: 730px;">
+</video>
 
 ---
 
@@ -232,7 +234,8 @@ Learn how to build a modern web interface for your agents using a full-stack cha
 
 **Watch the Agent Chat UI in action:**
 
-https://github.com/user-attachments/assets/agent-chat-ui-demo.mp4
+<video src="https://github.com/dfizzy247/LangChain-Python-SimpleOne/raw/main/Agent_ChatUI.mp4" controls="controls" style="max-width: 730px;">
+</video>
 
 </div>
 
