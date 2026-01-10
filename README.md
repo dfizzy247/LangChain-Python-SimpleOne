@@ -1,12 +1,12 @@
-# 🔗 Introduction to LangChain - Python
+# 🔗 LangChain Python - AI Agent Development
 
 ## Introduction
 
-Welcome to LangChain Academy's Introduction to LangChain course! This comprehensive hands-on course teaches you how to build intelligent AI agents using LangChain and Python. Through three progressive modules, you'll learn to create increasingly sophisticated agents—from simple chat assistants to complex multi-agent systems with human-in-the-loop capabilities.
+This comprehensive hands-on project demonstrates how to build intelligent AI agents using LangChain and Python. Through three progressive modules, this repository showcases increasingly sophisticated agents—from simple chat assistants to complex multi-agent systems with human-in-the-loop capabilities.
 
 ### What You'll Build
 
-This course features three complete agent projects that demonstrate real-world applications:
+This project features three complete agent implementations that demonstrate real-world applications:
 
 1. **Personal Chef Agent** - An AI assistant that helps you discover recipes and cooking techniques
 2. **Wedding Planner Agent** - A multi-agent system with specialized sub-agents for coordinating wedding plans
@@ -22,15 +22,15 @@ This course features three complete agent projects that demonstrate real-world a
 - [git](https://git-scm.com/install/) is recommended
 - A package/project manager: [uv](https://docs.astral.sh/uv/) (recommended) or [pip](https://pypi.org/project/pip/)
     - note: `uv` is also required in Module 2, Lesson 1 to run the MCP server with `uvx`
-- The course requires Python >=3.12, <3.14  If you use `uv`, it will take care of this for you. [More info](#python-virtual-environments)
+- This project requires Python >=3.12, <3.14  If you use `uv`, it will take care of this for you. [More info](#python-virtual-environments)
 
 ### Installation
 
-Download the course repository
+Clone this repository
 ```bash
 # Clone the repo
-git clone https://github.com/langchain-ai/lca-lc-foundations.git
-cd lca-lc-foundations
+git clone https://github.com/dfizzy247/LangChain-Python-SimpleOne.git
+cd LangChain-Python-SimpleOne
 ```
 
 Make a copy of example.env
@@ -53,7 +53,7 @@ GOOGLE_API_KEY='your_google_api_key_here'
 LANGSMITH_API_KEY='your_langsmith_api_key_here'
 # uncomment to set tracing to true when you set up your LangSmith account
 #LANGSMITH_TRACING=true
-LANGSMITH_PROJECT=lca-lc-foundation
+LANGSMITH_PROJECT=langchain-python-simpleone
 # Uncomment the following if you are on the EU instance:
 #LANGSMITH_ENDPOINT=https://eu.api.smith.langchain.com
 ```
@@ -268,10 +268,10 @@ pip install -r requirements.txt
 
 ### Model Providers
 
-If you don't have an OpenAI API key, you can sign up [here](https://openai.com/index/openai-api/). The course primarily uses gpt-5-nano which is very inexpensive.
-You may also obtain additional API keys for [Anthropic](https://console.anthropic.com) or [Google](https://docs.langchain.com/oss/python/integrations/providers/google). These models are only used in the first lesson.
+If you don't have an OpenAI API key, you can sign up [here](https://openai.com/index/openai-api/). This project primarily uses gpt-4o-mini which is very inexpensive.
+You may also obtain additional API keys for [Anthropic](https://console.anthropic.com) or [Google](https://docs.langchain.com/oss/python/integrations/providers/google). These models are only used in the first module.
 
-This course has been created using particular models and model providers.  You can use other providers, but you will need to update the API keys in the .env file and make some necessary code changes. LangChain supports many chat model providers. [More Info](https://docs.langchain.com/oss/python/integrations/providers/all_providers).
+This project has been created using particular models and model providers. You can use other providers, but you will need to update the API keys in the .env file and make some necessary code changes. LangChain supports many chat model providers. [More Info](https://docs.langchain.com/oss/python/integrations/providers/all_providers).
 
 Tavily is a search provider that returns search results in an LLM-friendly way. They have a generous free tier. [Tavily](https://tavily.com)
 
@@ -293,7 +293,7 @@ For more information on LangSmith, see our docs [here](https://docs.langchain.co
 
 ### Environment Variables
 
-This course uses the [dotenv](https://pypi.org/project/python-dotenv) module to read key-value pairs from the .env file and set them in the environment in the Jupyter notebooks. They do not need to be set globally in your system environment.
+This project uses the [dotenv](https://pypi.org/project/python-dotenv) module to read key-value pairs from the .env file and set them in the environment in the Jupyter notebooks. They do not need to be set globally in your system environment.
 
 **Note:** If you have API keys already set in your system environment, they may conflict with the ones in your .env file. The `env_utils.py` verification script will detect and warn you about such conflicts. By default, `load_dotenv()` does not override existing environment variables.
 
@@ -341,7 +341,7 @@ If you see "LANGSMITH_TRACING is enabled but LANGSMITH_API_KEY still has the exa
 1. Set a valid LangSmith API key in your .env file, or
 2. Comment out or set `LANGSMITH_TRACING=false` in your .env file
 
-Note: LangSmith is optional for evaluation and tracing. The course works without it.
+Note: LangSmith is optional for evaluation and tracing. The project works without it.
 
 </details>
 
@@ -358,4 +358,4 @@ If you see a warning about Python version not satisfying requirements, you need 
 
 ### Development Environment
 
-The course uses [Jupyter](https://jupyter.org/) notebooks. The Jupyter package is installed in the virtual environment and can be run as described above. Jupyter notebooks can also be edited and run in VSCode or other VSCode variants such as Windsurf or Cursor.
+This project uses [Jupyter](https://jupyter.org/) notebooks. The Jupyter package is installed in the virtual environment and can be run as described above. Jupyter notebooks can also be edited and run in VSCode or other VSCode variants such as Windsurf or Cursor.
